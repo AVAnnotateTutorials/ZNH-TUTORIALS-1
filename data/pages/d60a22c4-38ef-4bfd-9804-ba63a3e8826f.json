@@ -116,11 +116,33 @@
       ]
     },
     {
-      "type": "image",
-      "url": "https://iopn.library.illinois.edu/scalar/beyondnola/index",
+      "type": "paragraph",
       "children": [
         {
           "text": ""
+        }
+      ]
+    },
+    {
+      "type": "iframe",
+      "title": "Embedded content",
+      "height": 500,
+      "allowFullscreen": false,
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "url": "https://iopn.library.illinois.edu/scalar/beyondnola/media/ZORA%20NEALE%20HURSTON%20WEARING%20WHITE%20DRESS%20WHITE%20HAT%20STANDING%20IN%20FRONT%20OF%20PALM%20PLANTS%20GAZING%20AT%20THE%20SKY.jpg",
+      "embedTitle": "",
+      "description": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": ""
+            }
+          ]
         }
       ]
     },
@@ -141,6 +163,6 @@
   "slug": "introduction-to-project",
   "created_at": "2026-12-14T15:25:01.804Z",
   "created_by": "AVAnnotateTutorials",
-  "updated_at": "2026-12-14T15:59:50.390Z",
+  "updated_at": "2026-12-14T16:01:47.461Z",
   "updated_by": "AVAnnotateTutorials"
 }
