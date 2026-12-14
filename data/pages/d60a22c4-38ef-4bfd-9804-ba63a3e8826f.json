@@ -75,6 +75,37 @@
           "text": "\n"
         }
       ]
+    },
+    {
+      "type": "iframe",
+      "title": "Embedded content",
+      "height": 500,
+      "allowFullscreen": false,
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "url": "https://floridamemory.com/learn/classroom/learning-units/zora-neale-hurston/lessonplans/912grade/",
+      "embedTitle": "",
+      "description": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
     }
   ],
   "title": "Introduction to Project",
@@ -85,6 +116,6 @@
   "slug": "introduction-to-project",
   "created_at": "2026-12-14T15:25:01.804Z",
   "created_by": "AVAnnotateTutorials",
-  "updated_at": "2026-12-14T15:25:01.804Z",
+  "updated_at": "2026-12-14T15:27:53.256Z",
   "updated_by": "AVAnnotateTutorials"
 }
