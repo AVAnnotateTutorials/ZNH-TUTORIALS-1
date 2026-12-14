@@ -114,6 +114,23 @@
           "text": ""
         }
       ]
+    },
+    {
+      "type": "image",
+      "url": "https://iopn.library.illinois.edu/scalar/beyondnola/index",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
     }
   ],
   "title": "Introduction to Project",
@@ -124,6 +141,6 @@
   "slug": "introduction-to-project",
   "created_at": "2026-12-14T15:25:01.804Z",
   "created_by": "AVAnnotateTutorials",
-  "updated_at": "2026-12-14T15:57:33.591Z",
+  "updated_at": "2026-12-14T15:59:50.390Z",
   "updated_by": "AVAnnotateTutorials"
 }
